@@ -1,0 +1,5 @@
+Feature_Set,Num_Features,Max_Pairwise_Corr,Accuracy,Macro_F1,Binary_Accuracy,Train_Time_s
+Selected 6 (MI + Low-Redundancy),6,0.3922,0.9828,0.9622,0.9882,1.46
+Naive Top-6 MI (Payload Cluster),6,0.8323,0.8331,0.6489,0.9927,1.54
+Naive Top-6 Target Correlation,6,0.9922,0.9726,0.949,0.9845,1.46
+All 82 Clean Predictors,82,1.0,0.9948,0.9954,0.9963,7.18
