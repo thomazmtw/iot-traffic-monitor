@@ -1,0 +1,15 @@
+data/**
+!data/**/
+!data/**/.gitkeep
+models/*
+!models/.gitkeep
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+second_review/data/
+second_review/models/
+second_review/RT_IOT2022.csv
