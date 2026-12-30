@@ -1,0 +1,11 @@
+Model,Family,Train_Accuracy,Test_Accuracy,Acc_Gap,Train_Macro_F1,Test_Macro_F1,F1_Gap,Fit_Diagnosis
+DecisionTree,Single Decision Tree,0.9982,0.986,0.0123,0.9943,0.981,0.0133,Good Fit
+ExtraTrees,Tree Ensemble (Randomized),0.9982,0.9866,0.0116,0.9943,0.9784,0.0159,Good Fit
+RandomForest,Tree Ensemble (Bagging),0.9958,0.9864,0.0094,0.9926,0.9757,0.0169,Good Fit
+HistGradientBoosting,Histogram Boosting,0.9884,0.9828,0.0057,0.98,0.9709,0.0091,Good Fit
+KNN (k=5),Distance-Based,0.9831,0.9797,0.0033,0.9707,0.9652,0.0056,Good Fit
+MLP NeuralNet,Neural Network (MLP),0.9599,0.957,0.0029,0.9371,0.9364,0.0007,Good Fit
+LogisticRegression,Linear Classifier,0.7613,0.7666,-0.0053,0.7321,0.7365,-0.0044,Underfitting (High Bias)
+GaussianNB,Probabilistic (Naive Bayes),0.7509,0.76,-0.0091,0.7033,0.7073,-0.004,Underfitting (High Bias)
+LinearSVC,Support Vector Machine,0.662,0.6639,-0.0019,0.6578,0.6613,-0.0034,Underfitting (High Bias)
+AdaBoost,Adaptive Boosting,0.6923,0.6917,0.0006,0.634,0.6422,-0.0082,Underfitting (High Bias)
